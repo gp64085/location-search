@@ -9,6 +9,9 @@ A React application that allows users to search for locations and view them on a
 - **Real-time Navigation**: Click "Go" to fly to selected locations on the map
 - **Responsive Design**: Clean UI built with Tailwind CSS
 
+<img width="1918" height="913" alt="image" src="https://github.com/user-attachments/assets/2002aac8-e4b7-4066-88af-fc193aaa2a94" />
+
+
 ## Tech Stack
 
 - **React 19** with TypeScript
